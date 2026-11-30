@@ -206,6 +206,16 @@
     "ibm.webcasts.com/starthere.jsp?ei=1774310&tp_key=c4a79edc06": {
       "description": "Get ready for Atlanta! Learn how to maximize your TechXchange experience with onsite certification exams. Get the first look of our new certifications launching in October (or at the conference), including an exciting new AI credential. We'll also explore IBM and HashiCorp certifications that tailors to your career path/growth.",
       "source": "reference-deck"
+    },
+    "webinars.techstronglearning.com/agentic-runtime-security-on-aws-identity-least-privilege-and-audit-for-ai-agents-with-ibm-verify-identity-access-and-hashicorp-vault-1": {
+      "description": "This session covers identity, least privilege, and audit for AI agents with IBM Verify Identity Access and HashiCorp Vault, including how to tell which user authorized an agent's action across identity, secrets, and database logs.",
+      "source": "llm:copilot/claude-haiku-5.5",
+      "written": "2026-11-30"
+    },
+    "webinars.techstronglearning.com/aws-immersion-day-getting-started-with-terraform": {
+      "description": "Product experts explain how to integrate AWS services and HashiCorp Terraform to automate, optimize, and scale infrastructure across all environments using infrastructure as code.",
+      "source": "llm:copilot/claude-haiku-5.5",
+      "written": "2026-11-30"
     }
   },
   "highlights": {
@@ -378,6 +388,13 @@
       ],
       "source": "reference-deck"
     },
+    "terraform-enterprise/2.0.10": {
+      "bullets": [
+        "**Security updates:** seven vulnerabilities in Ruby's regex engine and string case conversion."
+      ],
+      "source": "llm:copilot/claude-haiku-5.5",
+      "written": "2026-11-30"
+    },
     "terraform-enterprise/2.0.5": {
       "bullets": [
         "Delivers targeted reliability, identity and integration improvements, addressing SCIM synchronization with Microsoft Entra ID, GitHub Enterprise Cloud workflows, private registry processing, and security vulnerabilities."
@@ -425,6 +442,13 @@
       ],
       "source": "llm:ica-gateway/claude-haiku-5-5",
       "written": "2026-11-05"
+    },
+    "terraform-enterprise/2.1.2": {
+      "bullets": [
+        "Terraform Enterprise adds beta **blue/green upgrades without downtime** for active-active deployments on Docker, Kubernetes, OpenShift, and Podman, and updates Ruby to 3.4.13 to address seven vulnerabilities."
+      ],
+      "source": "llm:copilot/claude-haiku-5.5",
+      "written": "2026-11-30"
     },
     "terraform/1.15.9": {
       "bullets": [
@@ -760,6 +784,13 @@
       ],
       "source": "llm:ica-gateway/claude-haiku-5-5",
       "written": "2026-11-16"
+    },
+    "terraform-enterprise/2.1.2": {
+      "bullets": [
+        "Terraform Enterprise adds beta **blue/green upgrades without downtime**."
+      ],
+      "source": "llm:copilot/claude-haiku-5.5",
+      "written": "2026-11-30"
     },
     "terraform/1.17.0": {
       "bullets": [
