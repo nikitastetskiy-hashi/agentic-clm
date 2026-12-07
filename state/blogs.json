@@ -93,6 +93,11 @@
   ],
   "vault": [
     {
+      "date": "2026-12-03",
+      "title": "From cryptographic risk to crypto-agility in five stages",
+      "url": "https://www.hashicorp.com/en/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages"
+    },
+    {
       "date": "2026-11-18",
       "title": "Building a secure foundation for AI on Kubernetes with HashiCorp Vault",
       "url": "https://www.hashicorp.com/blog/building-a-secure-foundation-for-ai-on-kubernetes-with-hashicorp-vault"

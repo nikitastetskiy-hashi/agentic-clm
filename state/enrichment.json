@@ -42,6 +42,11 @@
       "title_markup": "Eliminate **Secret Zero** for on-prem workloads with Vault 2.2",
       "written": "2026-11-05"
     },
+    "hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages": {
+      "source": "llm:copilot/claude-haiku-5.5",
+      "title_markup": "From cryptographic risk to **crypto-agility** in five stages",
+      "written": "2026-12-07"
+    },
     "hashicorp.com/blog/from-exposed-secrets-to-managed-credentials": {
       "source": "llm:ica-gateway/claude-haiku-5-5",
       "title_markup": "From exposed secrets to **managed credentials**: Reducing credential risk across the application lifecycle",
@@ -381,6 +386,13 @@
       ],
       "source": "llm:ica-gateway/claude-haiku-5-5",
       "written": "2026-11-02"
+    },
+    "hcp-vault/2026-12-02": {
+      "bullets": [
+        "HCP Vault Dedicated 2.2.2 adds **Transit crypto agility** for changing key algorithms without updating downstream references. It also adds ML-DSA certificates to PKI, workload identity federation for private clusters, and synced secret propagation."
+      ],
+      "source": "llm:copilot/claude-haiku-5.5",
+      "written": "2026-12-07"
     },
     "terraform-enterprise/1.2.4": {
       "bullets": [
@@ -749,6 +761,13 @@
       ],
       "source": "llm:ica-gateway/claude-haiku-5-5",
       "written": "2026-11-16"
+    },
+    "hcp-vault/2026-12-02": {
+      "bullets": [
+        "HCP Vault Dedicated 2.2.2 adds **Transit crypto agility** for changing key algorithms."
+      ],
+      "source": "llm:copilot/claude-haiku-5.5",
+      "written": "2026-12-07"
     },
     "terraform-enterprise/2.0.6": {
       "bullets": [
